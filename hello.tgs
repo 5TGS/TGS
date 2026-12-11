@@ -1,0 +1,4 @@
+toutput="WELCOME TO TGS"
+wait:10
+toutput="TGS IS WORKING!"
+exit

@@ -1,0 +1,11 @@
+screenclear
+cursor:5,5
+tprint="Hello from TGS!"
+cursor:7,5
+tprint="Press any key: "
+getkey
+var="key"
+cursor:9,5
+tprint="You pressed: "
+varprint="key"
+exit

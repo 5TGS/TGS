@@ -1,0 +1,16 @@
+ask=["Do you understand TGS?"]
+   optionA="Yes"
+   optionB="No"
+getanswer
+   var="answer"
+runsametick{
+   if var"answer"="optionA"
+      then
+      toutput="YAY GOOD JOB"
+   if var"answer"="optionB"
+      then
+      toutput="KEEP LEARNING TGS!"
+   toutput="TICK COMPLETE"
+}
+exit
+

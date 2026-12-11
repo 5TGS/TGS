@@ -1,0 +1,13 @@
+toutput=" ___   ___    ___"
+toutput="|_ _| |  _   |___"
+toutput=" |_|  |__|    __|"
+toutput="-----------------"
+toutput="TGSfetch"
+toutput="finding specs"
+wait:3
+toutput="Shell: TGShell"
+toutput="OS: TGS"
+toutput="architecture: x86_64"
+toutput="Memory: 8 GB ddr4"
+toutput="TGS made by 5TGS; Chris Gray"
+exit

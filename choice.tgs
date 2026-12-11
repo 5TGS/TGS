@@ -1,0 +1,19 @@
+ask=["Do you understand TGS?"]
+   optionA="Yes"
+   optionB="No"
+getanswer
+   var="answer1"
+toutput="First answer saved!"
+ask=["Are you alone?"]
+   optionA="yes"
+   optionB="no"
+getanswer
+   var="answer2"
+toutput="Second answer saved!"
+if var"answer1"="optionA"
+   then
+   toutput="YAY GOOD JOB"
+if var"answer2"="optionB"
+   then
+   toutput="THANKS FOR THE INFO!"
+exit

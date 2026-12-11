@@ -1,0 +1,4 @@
+toutput="welcome from teditor!"
+wait:5
+toutput="bye!"
+exit

@@ -1,0 +1,10 @@
+function second{
+   toutput="SECOND FUNCTION WORKS"
+}
+function first{
+   toutput="FIRST FUNCTION WORKS"
+   runfunction second
+}
+runfunction first
+exit
+

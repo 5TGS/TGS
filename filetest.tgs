@@ -1,0 +1,9 @@
+filecreate="text/notes.txt"
+asktext=["What should the file contain?"]
+   var="contents"
+filewrite="text/notes.txt" var"contents"
+fileread="text/notes.txt"
+   var="saved"
+toutput="The file contains:"
+varoutput="saved"
+exit

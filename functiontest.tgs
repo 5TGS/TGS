@@ -1,0 +1,28 @@
+toutput="welcome to the TGS function test."
+wait:3
+ask=["do you like functions?"]
+   optionA="yes of course"
+   optionB="hell no"
+getanswer
+   var="answer1"
+function confirm{
+   ask=["are you sure?"]
+   optionA="yes i am"
+   optionB="no nevermind"
+getanswer
+   var="answer2"
+}
+if var"answer1"="optionA"
+   then
+   runfunction confirm
+toutput="thinking"
+wait:5
+runsametick{
+if var"answer2"="optionA"
+   then
+   toutput="Okay! thanks"
+if var"answer2"="optionB"
+   then
+   toutput="damn. well, see you next time!"
+}
+exit

@@ -1,0 +1,5 @@
+getkey
+var="key"
+toutput="Key detected:"
+varoutput="key"
+exit

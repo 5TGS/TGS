@@ -1,0 +1,5 @@
+asktext=["What is your name?"]
+   var="name"
+toutput="Your name is:"
+varoutput="name"
+exit

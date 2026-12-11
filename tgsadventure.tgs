@@ -1,0 +1,40 @@
+toutput="WELCOME TO TGS ADVENTURE!"
+wait:1
+toutput="This is a short adventure game to test TGS v0.8"
+wait:3
+ask=["Who will you play as?"]
+   optionA="Chris"
+   optionB="Linus"
+getanswer
+   var="character"
+wait:3
+toutput="you chose:"
+runsametick{
+if var"character"="optionA"
+then
+   toutput="Chris!"
+if var"character"="optionB"
+then 
+   toutput="Linus!"
+}
+wait:2
+ask=["Would you like to kill this monster?"]
+   optionA="Yes! *slash*"
+   optionB="No! *spare*"
+getanswer
+   var="attackmonster"
+toutput="you think about what to do!"
+runsametick{
+if var"attackmonster"="optionA"
+then
+   toutput="You killed the monster! -1 reputation, +1 GOLD"
+if var"attackmonster="optionB"
+then
+   toutpout="You spared the monster! +1 reputation"
+}
+
+loop 5 {
+toutput="debug worked!"
+}
+
+exit

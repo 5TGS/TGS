@@ -1,0 +1,12 @@
+bufferopen="editor" "text/teditor.txt"
+bufferdraw="editor"
+loop if "editor_active"="1" 100000 {
+   getkey
+   var="key"
+   bufferinput="editor" var"key"
+   if var"editor_active"="1"
+      then
+      bufferdraw="editor"
+}
+screenclear
+toutput="TEditor closed."

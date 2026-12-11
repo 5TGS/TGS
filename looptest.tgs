@@ -1,0 +1,5 @@
+Loop 3 {
+toutput="Hello!"
+wait:1
+}
+exit
